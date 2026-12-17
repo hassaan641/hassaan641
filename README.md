@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile.svg" width="100%" alt="Muhammad Hassaan Noor: about, VIP Watch for restaurants, Odoo AI Chat Assistant, RAG and AI Agents, gym and school websites, education">
+<img src="./profile-v2.svg" width="100%" alt="Muhammad Hassaan Noor: about, VIP Watch for restaurants, Odoo AI Chat Assistant, RAG and AI Agents, gym and school websites, education">
 
 [![Gym Website](https://img.shields.io/badge/Gym_Website-2537D5?style=for-the-badge)](https://trf-gym.netlify.app)
 [![School Website](https://img.shields.io/badge/School_Website-2537D5?style=for-the-badge)](https://msl-school.netlify.app)
